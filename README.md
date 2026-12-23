@@ -59,4 +59,4 @@ jupyter notebook tcc.ipynb
 ## Autora
 **Emilly Hino**  
 Tecnóloga em Ciência de Dados
-[LinkedIn](https://linkedin.com/in/emillyhino) · [GitHub](https://github.com/emillyhino)
+[LinkedIn](https://linkedin.com/in/emillynoriko) · [GitHub](https://github.com/emillyhino)
